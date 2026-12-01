@@ -4,8 +4,20 @@
     <title>AL.com Sports - Alabama &amp; Auburn Videos</title>
     <link>https://www.al.com</link>
     <description>Combined video feed from Alabama Crimson Tide and Auburn Tigers on AL.com</description>
-    <lastBuildDate>Mon, 30 Nov 2026 23:22:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:58:46 +0000</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml"/>
+    <item>
+      <title>IRON BOWL DISASTER! 🤕 DeBoer says Tide WASN'T READY! Is Alabama OUT of the playoff? w/ FunnyMaine!</title>
+      <link>https://www.youtube.com/watch?v=0csF0eW_DIk</link>
+      <guid isPermaLink="false">0csF0eW_DIk</guid>
+      <pubDate>Tue, 01 Dec 2026 00:30:15 +0000</pubDate>
+      <author>Alabama Crimson Tide on AL.com</author>
+      <description>Jermaine "FunnyMaine" Johnson joins Ben Flanagan to break down what happened in Alabama's 30-23 loss to Auburn in the Iron Bowl. Was it all Ryan Grubb's fault? Did the players fail to execute? Is Alabama now out of the College Football Playoff? Kalen DeBoer said the Crimson Tide were not ready to play. What does that mean for DeBoer and Alabama in the big picture? Ben also breaks down what went wrong and what the future might look like in Tuscaloosa.
+
+This episode is brought to you by Go Build Alabama. Looking for work you can truly be proud of? Go Build Alabama's job board connects career seekers with employers across the state's commercial construction industry. Find your next great job today at https://gobuildalabama.com.</description>
+      <media:thumbnail url="https://i1.ytimg.com/vi/0csF0eW_DIk/hqdefault.jpg" width="480" height="360"/>
+      <media:content url="https://www.youtube.com/watch?v=0csF0eW_DIk" medium="video"/>
+    </item>
     <item>
       <title>Nothing better than pressure wreaking HAVOC 🔨 💎 #WDE #Auburn #WarEagle #IronBowl #Alabama</title>
       <link>https://www.youtube.com/shorts/z-84cTnaXGc</link>
@@ -311,16 +323,6 @@ AL.com media coverage presented by Inline Electric Supply Co. Inc.</description>
 AL.com media coverage is presented by Alabama Credit Union</description>
       <media:thumbnail url="https://i4.ytimg.com/vi/74dpFXkIKZk/hqdefault.jpg" width="480" height="360"/>
       <media:content url="https://www.youtube.com/watch?v=74dpFXkIKZk" medium="video"/>
-    </item>
-    <item>
-      <title>Alabama arrives for the 2026 Iron Bowl</title>
-      <link>https://www.youtube.com/shorts/kqXq8y6lwiM</link>
-      <guid isPermaLink="false">kqXq8y6lwiM</guid>
-      <pubDate>Sat, 28 Nov 2026 22:51:12 +0000</pubDate>
-      <author>Alabama Crimson Tide on AL.com</author>
-      <description></description>
-      <media:thumbnail url="https://i4.ytimg.com/vi/kqXq8y6lwiM/hqdefault.jpg" width="480" height="360"/>
-      <media:content url="https://www.youtube.com/watch?v=kqXq8y6lwiM" medium="video"/>
     </item>
   </channel>
 </rss>
