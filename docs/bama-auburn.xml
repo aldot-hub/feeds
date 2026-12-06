@@ -4,8 +4,18 @@
     <title>AL.com Sports - Alabama &amp; Auburn Videos</title>
     <link>https://www.al.com</link>
     <description>Combined video feed from Alabama Crimson Tide and Auburn Tigers on AL.com</description>
-    <lastBuildDate>Sun, 06 Dec 2026 11:57:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:57:24 +0000</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Year one: burst Alabama’s playoff bubble 💪 #WDE #Auburn #WarEagle #IronBowl #CFP</title>
+      <link>https://www.youtube.com/shorts/6XB9VUcL6TQ</link>
+      <guid isPermaLink="false">6XB9VUcL6TQ</guid>
+      <pubDate>Sun, 06 Dec 2026 17:40:57 +0000</pubDate>
+      <author>Auburn Tigers on AL.com</author>
+      <description></description>
+      <media:thumbnail url="https://i3.ytimg.com/vi/6XB9VUcL6TQ/hqdefault.jpg" width="480" height="360"/>
+      <media:content url="https://www.youtube.com/watch?v=6XB9VUcL6TQ" medium="video"/>
+    </item>
     <item>
       <title>Kirby Smart pays homage to legendary SEC coaches including Pat Dye, Nick Saban and Steve Spurrier</title>
       <link>https://www.youtube.com/shorts/pCAZz9SXL0A</link>
@@ -325,16 +335,6 @@ This episode is brought to you by Go Build Alabama. Looking for work you can tru
       <description></description>
       <media:thumbnail url="https://i3.ytimg.com/vi/jsLif-e6nuA/hqdefault.jpg" width="480" height="360"/>
       <media:content url="https://www.youtube.com/watch?v=jsLif-e6nuA" medium="video"/>
-    </item>
-    <item>
-      <title>‘What’s a LANK?’ 😂 Auburn players go wild after beating Alabama in the Iron Bowl. #WarEagle</title>
-      <link>https://www.youtube.com/shorts/UCeHZ1GmMEk</link>
-      <guid isPermaLink="false">UCeHZ1GmMEk</guid>
-      <pubDate>Sun, 29 Nov 2026 17:23:54 +0000</pubDate>
-      <author>Auburn Tigers on AL.com</author>
-      <description></description>
-      <media:thumbnail url="https://i2.ytimg.com/vi/UCeHZ1GmMEk/hqdefault.jpg" width="480" height="360"/>
-      <media:content url="https://www.youtube.com/watch?v=UCeHZ1GmMEk" medium="video"/>
     </item>
   </channel>
 </rss>
