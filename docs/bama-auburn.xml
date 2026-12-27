@@ -4,8 +4,18 @@
     <title>AL.com Sports - Alabama &amp; Auburn Videos</title>
     <link>https://www.al.com</link>
     <description>Combined video feed from Alabama Crimson Tide and Auburn Tigers on AL.com</description>
-    <lastBuildDate>Sun, 27 Dec 2026 19:55:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:26:00 +0000</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Auburn QB Byrum Brown speaks on Tigers' preparation, expectations for Gator Bowl against Louisville</title>
+      <link>https://www.youtube.com/watch?v=21-MhdwN-2g</link>
+      <guid isPermaLink="false">21-MhdwN-2g</guid>
+      <pubDate>Sun, 27 Dec 2026 22:07:03 +0000</pubDate>
+      <author>Auburn Tigers on AL.com</author>
+      <description>Auburn quarterback Byrum Brown spoke with the media about the Tigers' preparation and expectations for facing Louisville in the Gator Bowl.</description>
+      <media:thumbnail url="https://i3.ytimg.com/vi/21-MhdwN-2g/hqdefault.jpg" width="480" height="360"/>
+      <media:content url="https://www.youtube.com/watch?v=21-MhdwN-2g" medium="video"/>
+    </item>
     <item>
       <title>Alabama football's BEST &amp; WORST moments of the 2026 season! 🎄 What we NEED out of the Tide in 2027!</title>
       <link>https://www.youtube.com/watch?v=TjXxI9UsNp0</link>
@@ -331,16 +341,6 @@ AL.com media coverage is presented by Inline Electric Supply Co. Inc.
 #wareagle #wde #secfootball #auburnfootball</description>
       <media:thumbnail url="https://i2.ytimg.com/vi/Qoy0G0RidV0/hqdefault.jpg" width="480" height="360"/>
       <media:content url="https://www.youtube.com/watch?v=Qoy0G0RidV0" medium="video"/>
-    </item>
-    <item>
-      <title>“One game doesn’t define you.” Governor-elect, Senator, former Auburn head coach Tuberville on Tide</title>
-      <link>https://www.youtube.com/shorts/gf12ZmY4x94</link>
-      <guid isPermaLink="false">gf12ZmY4x94</guid>
-      <pubDate>Fri, 04 Dec 2026 23:32:53 +0000</pubDate>
-      <author>Auburn Tigers on AL.com</author>
-      <description></description>
-      <media:thumbnail url="https://i4.ytimg.com/vi/gf12ZmY4x94/hqdefault.jpg" width="480" height="360"/>
-      <media:content url="https://www.youtube.com/watch?v=gf12ZmY4x94" medium="video"/>
     </item>
   </channel>
 </rss>
